@@ -22,13 +22,7 @@ categories: 工具（Tools）
 
 ```powershell
 winget install yt-dlp.yt-dlp
-winget install Gyan.FFmpeg
-```
-
-也可以使用 `scoop` 或 `choco`：
-
-```powershell
-scoop install yt-dlp ffmpeg
+winget install -i yt-dlp.yt-dlp.nightly (推荐)
 ```
 
 ### macOS
@@ -101,7 +95,7 @@ yt-dlp \
 Windows 下可以把保存目录换成：
 
 ```bash
--P "D:\Videos"
+-P "D:\Downloads"
 ```
 
 如果只想要 1080p 以内：
@@ -137,7 +131,7 @@ yt-dlp \
 Windows 示例：
 
 ```bash
-yt-dlp -x -f "ba" --audio-format best --embed-thumbnail --convert-thumbnails jpg --embed-metadata -P "D:\Music" -o "%(title)s.%(ext)s" "视频URL"
+yt-dlp -x -f "ba" --audio-format best --embed-thumbnail --convert-thumbnails jpg --embed-metadata -P "D:\Downloads" -o "%(title)s.%(ext)s" "视频URL"
 ```
 
 关键参数解释：
