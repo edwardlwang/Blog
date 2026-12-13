@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@renbaoshuo/markdown-it-katex": "^2.0.2",
-    "hexo": "^8.0.0",
+    "hexo": "^8.1.2",
     "hexo-deployer-git": "^4.0.0",
     "hexo-douban": "^2.3.6",
     "hexo-generator-archive": "^2.0.0",
@@ -26,12 +26,12 @@
     "hexo-renderer-pug": "^3.0.0",
     "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
-    "hexo-theme-butterfly": "^5.5.4",
-    "hexo-theme-landscape": "^1.0.0",
+    "hexo-theme-butterfly": "^5.7.3",
+    "hexo-theme-landscape": "^1.1.0",
     "hexo-wordcount": "^6.0.1",
-    "katex": "^0.16.28",
+    "katex": "^0.16.47",
     "linkify-it": "^6.1.0",
-    "markdown-it": "^15.0.0",
+    "markdown-it": "^15.0.3",
     "moment-timezone": "^0.6.6"
   },
   "allowScripts": {
